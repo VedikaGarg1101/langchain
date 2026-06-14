@@ -1,0 +1,2 @@
+# langchain
+Practicing Rag pipeline
